@@ -49,7 +49,7 @@ I split the 2,500 households into three groups:
 
 Spending rose for everyone, so part of the increase has nothing to do with campaigns. But the more involved a household was with campaigns, the faster its spending grew.
 
-Chart 1: ![Spend per household per day, before vs after campaigns]<img width="600" height="371" alt="chart1_before_after png" src="https://github.com/user-attachments/assets/49614c6c-2f74-458f-8a18-18d5229d7fce" />
+ width="600" height="371" alt="chart1_before_after png" src="https://github.com/user-attachments/assets/49614c6c-2f74-458f-8a18-18d5229d7fce" />
 
 
 
@@ -65,7 +65,7 @@ Chart 1: ![Spend per household per day, before vs after campaigns]<img width="60
 
 The redemption rate shows who *uses* each type. It doesn't show which type grows spending. The data doesn't explain what the types mean, so I haven't guessed.
 
-Chart 2: ![Redemption rate by campaign type]<img width="600" height="371" alt="chart2_redemption_by_type png" src="https://github.com/user-attachments/assets/6371c47c-aaad-4a34-b5ad-96efe28955a0" />
+ width="600" height="371" alt="chart2_redemption_by_type png" src="https://github.com/user-attachments/assets/6371c47c-aaad-4a34-b5ad-96efe28955a0" />
 
 
 
