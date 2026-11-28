@@ -49,7 +49,7 @@ I split the 2,500 households into three groups:
 
 Spending rose for everyone, so part of the increase has nothing to do with campaigns. But the more involved a household was with campaigns, the faster its spending grew.
 
-Chart 1: ![Spend per household per day, before vs after campaigns](charts/chart1_before_after.png)
+Chart 1: ![Spend per household per day, before vs after campaigns](chartschart1_before_after.png)
 
 **The discounts are small.** Coupon discounts were about 1.1% of the redeemers' sales (about $32,000 on about $2.87 million).
 
@@ -63,7 +63,7 @@ Chart 1: ![Spend per household per day, before vs after campaigns](charts/chart1
 
 The redemption rate shows who *uses* each type. It doesn't show which type grows spending. The data doesn't explain what the types mean, so I haven't guessed.
 
-Chart 2: ![Redemption rate by campaign type](charts/chart2_redemption_by_type.png)
+Chart 2: ![Redemption rate by campaign type](chartschart2_redemption_by_type.png)
 
 **Age.** Among households with demographics, redemption rates were similar from age 25 upwards (about 37% to 45%). The 19-24 group looked lower (about 20%), but it had only 45 households, so I don't trust that number.
 
