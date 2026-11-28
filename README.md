@@ -49,7 +49,7 @@ I split the 2,500 households into three groups:
 
 Spending rose for everyone, so part of the increase has nothing to do with campaigns. But the more involved a household was with campaigns, the faster its spending grew.
 
-Chart 1: ![Spend per household per day, before vs after campaigns](chartschart1_before_after.png)
+Chart 1: ![Spend per household per day, before vs after campaigns](charts/chartschart1_before_after.png.png)
 
 **The discounts are small.** Coupon discounts were about 1.1% of the redeemers' sales (about $32,000 on about $2.87 million).
 
