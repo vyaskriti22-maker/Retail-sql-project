@@ -12,7 +12,8 @@ I made up a brief to give the project a real goal. It's **fictional**, not from 
 
 > A Head of Marketing at a regional supermarket chain says: "We spend a lot on coupon campaigns and finance is reviewing the budget. I don't know if they're working. 
 (1) Are our coupon campaigns worth what they cost us? 
-(2) If we keep them, who should we send them to? I can't run a new experiment before the review. I need a one-page recommendation with real numbers."
+(2) If we keep them, who should we send them to?
+ I can't run a new experiment before the review. I need a one-page recommendation with real numbers."
 
 ## The data
 
@@ -20,7 +21,7 @@ I made up a brief to give the project a real goal. It's **fictional**, not from 
 
 - 2,500 households, about 2.6 million purchase lines, days 1 to 711 (about 2 years)
 - 7 tables used: transactions, products, household demographics, campaigns, campaign descriptions, coupons and coupon redemptions
-- I left out the very large causal_data table because I didn't need it
+- I left out the very large causal_data table (in-store displays and mailers) because my question was about coupons.
 - These are **frequent shoppers at one retailer**, so the findings may not hold for every customer
 
 ## How my question changed
@@ -48,6 +49,8 @@ I split the 2,500 households into three groups:
 
 Spending rose for everyone, so part of the increase has nothing to do with campaigns. But the more involved a household was with campaigns, the faster its spending grew.
 
+Chart 1: ![Spend per household per day, before vs after campaigns](charts/chart1_before_after.png)
+
 **The discounts are small.** Coupon discounts were about 1.1% of the redeemers' sales (about $32,000 on about $2.87 million).
 
 **Campaign types.** Type A reached almost every campaign household and had the best redemption rate.
@@ -59,6 +62,8 @@ Spending rose for everyone, so part of the increase has nothing to do with campa
 | C | 397 | 38 | about 10% |
 
 The redemption rate shows who *uses* each type. It doesn't show which type grows spending. The data doesn't explain what the types mean, so I haven't guessed.
+
+Chart 2: ![Redemption rate by campaign type](charts/chart2_redemption_by_type.png)
 
 **Age.** Among households with demographics, redemption rates were similar from age 25 upwards (about 37% to 45%). The 19-24 group looked lower (about 20%), but it had only 45 households, so I don't trust that number.
 
@@ -85,6 +90,7 @@ The redemption rate shows who *uses* each type. It doesn't show which type grows
 - Campaign types A, B and C aren't described in the data
 - Campaigns overlap heavily (30 campaigns, many running on the same days), so I compared before and after day 224 instead of measuring each campaign separately
 - One campaign ends on day 719, slightly after the data stops at day 711
+- Spend totals include fuel (KIOSK-GAS) and miscellaneous sales, about 8% of all sales. 
 
 ## Checks I ran
 
@@ -94,9 +100,9 @@ The redemption rate shows who *uses* each type. It doesn't show which type grows
 - I replaced one table that came from a modified copy of the dataset with the official one
 
 ## Files
-
-- `project_queries.sql`: every query, with comments
-- `findings_log.md`: my notes on each step and what I learned
+   
+- [Project_queries.sql](Project_queries.sql): all the queries I ran, numbered and commented
+- [Findings_log.md](Findings_log.md): my notes for each step: question, query, what I saw, so what
 
 ## Next steps
 

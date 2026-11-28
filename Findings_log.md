@@ -1,3 +1,9 @@
+
+
+**The two questions this project answers-**
+
+
+
 **★ 1. Are our coupon campaigns worth what they cost us?**
 
 
@@ -54,9 +60,7 @@
 
 
 
-***Cleaning note:*** *Gas and Misc Sales Transactions are not normal shopping, so I may exclude them*
-
-
+***Cleaning note:*** *KIOSK-GAS and MISC SALES TRAN are not normal grocery shopping. I did not exclude them, so they are included in all spend totals. Together they are about 8% of sales (gas about 6.8%, misc about 1.5%).*
 
 
 
@@ -82,7 +86,7 @@
 
 **Question:** Of the households that received campaigns, how many redeemed a coupon, and did every redeemer actually receive a campaign?
 
-**Query**: Households in campaign\_table, and redeemers matched to campaign\_table by household\_key (both to be saved in project\_queries.sql)
+**Query**: Households in campaign\_table (Query 3b) and redeemers matched to campaign\_table by household\_key (Query 3), saved in project\_queries.sql
 
 **What I saw:** 1,584 households received campaigns. All 434 redeemers are among them.
 
@@ -102,7 +106,7 @@
 
 **What I saw:** The top household (1510) made 1,300 baskets and spent 11,211.37. The 10th (1453) made 761 baskets and spent 21,661.29. Spend does not follow frequency: household 1467 made 835 baskets but spent only 2,957.82.
 
-So what: Even the 10th most frequent household shops very regularly, so this dataset probably has few one-time buyers to win back. Because of that, I changed the question from “which promotions bring customers back” to “do coupon households shop or spend more than others?” Frequency and spend are not the same thing, so I should compare both, not just baskets.
+**So what:** Even the 10th most frequent household shops very regularly, so this dataset probably has few one-time buyers to win back. Because of that, I changed the question from “which promotions bring customers back” to “do coupon households shop or spend more than others?” Frequency and spend are not the same thing, so I should compare both, not just baskets.
 
 
 
@@ -152,7 +156,7 @@ So what: Even the 10th most frequent household shops very regularly, so this dat
 
 **Question:** How does shopping frequency differ between households with no campaign, campaign but no redemption, and redeemers?
 
-**Query:** Average baskets per household using IN and NOT IN on campaign\_table and coupon\_redempt (saved in project\_queries.sql)
+**Query:** One query labelling every household with CASE WHEN (no campaign / campaign, no redemption / redeemed), then grouped by label (Query 7, saved in project\_queries.sql)
 
 **What I saw:** No campaign about 39 baskets. Campaign but never redeemed about 136. Redeemed about 193.
 
@@ -170,7 +174,7 @@ So what: Even the 10th most frequent household shops very regularly, so this dat
 
 **Question:** How many households are in each of the three groups?
 
-**Query:** Distinct households in transaction\_data, plus the earlier campaign and redemption counts (saved in project\_queries.sql)
+**Query:** Group sizes come from the same CASE WHEN query as Entry 7. Total households from Query 8 (saved in project\_queries.sql)
 
 **What I saw:** 2,500 households in total. 916 never got a campaign, 1,150 got one but never redeemed, and 434 redeemed.
 
@@ -188,7 +192,7 @@ So what: Even the 10th most frequent household shops very regularly, so this dat
 
 **Question:** How much does each group spend per household?
 
-**Query:** Total SALES\_VALUE divided by distinct households, for each of the three groups (saved in project\_queries.sql)
+**Query:** Spend per household per group from Query 7, cross-checked with Query 9 (saved in project\_queries.sql)
 
 **What I saw:** No campaign about $1,029. Campaign but never redeemed about $3,691. Redeemed about $6,615. These are totals per household over about 2 years, in dollars.
 
@@ -452,7 +456,7 @@ So what: Even the 10th most frequent household shops very regularly, so this dat
 
 **Question:** Did the extra spending from redeemers outweigh the coupon discounts?
 
-**Query:** Calculated by hand from Entries 10, 15, 16 and 19
+**Query:** Calculated by hand from Entries 10, 15, 16 and 19, with steps written out in project\_queries.sql (Query 20)
 
 **What I saw:** If redeemers had grown like the middle group (43%), their “after” would be about $9.40, not $10.56. The extra of about $1.16 per household per day over 488 days and 434 households is about $245,000 of sales, against about $31,960 of coupon discount (about $7.70 per $1).
 
@@ -548,23 +552,7 @@ So what: Even the 10th most frequent household shops very regularly, so this dat
 
 **So what:** Redemption rates are similar across ages 25 and over (about 37% to 45%), so age is a weak guide for targeting. The 19-24 group is lower (about 20%) but has only 45 households, so I can’t trust it. These findings cover only households with demographics, which are not a random sample.
 
-
-
 &#x20;
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+&#x20;
 
