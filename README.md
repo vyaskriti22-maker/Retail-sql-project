@@ -49,7 +49,8 @@ I split the 2,500 households into three groups:
 
 Spending rose for everyone, so part of the increase has nothing to do with campaigns. But the more involved a household was with campaigns, the faster its spending grew.
 
- width="600" height="371" alt="chart1_before_after png" src="https://github.com/user-attachments/assets/49614c6c-2f74-458f-8a18-18d5229d7fce" />
+ <img width="600" height="371" alt="chart1_before_after png" src="https://github.com/user-attachments/assets/2f1fdb34-3138-4d1c-8d5a-27fe1726f380" />
+
 
 
 
@@ -65,7 +66,8 @@ Spending rose for everyone, so part of the increase has nothing to do with campa
 
 The redemption rate shows who *uses* each type. It doesn't show which type grows spending. The data doesn't explain what the types mean, so I haven't guessed.
 
- width="600" height="371" alt="chart2_redemption_by_type png" src="https://github.com/user-attachments/assets/6371c47c-aaad-4a34-b5ad-96efe28955a0" />
+<img width="600" height="371" alt="chart2_redemption_by_type png" src="https://github.com/user-attachments/assets/4a29e07e-fce5-481a-9627-eef86408f19e" />
+
 
 
 
