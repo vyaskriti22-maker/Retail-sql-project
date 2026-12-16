@@ -2,7 +2,8 @@
 
 **In one line:** Households that redeemed coupons spent more after campaigns began, but I can't prove the campaigns caused it, and in this README I explain why.
 
-![Dashboard](coupon_campaign_dashboard_pbix.png)
+<img width="811" height="741" alt="coupon_campaign_dashboard pbix" src="https://github.com/user-attachments/assets/ae96bf8e-682f-40b5-9054-a84ac351b90d" />
+
 
 I'm a MCom graduate (Economics and Finance) building my first data analytics project. I did the analysis in SQL (SQLite, using DB Browser). This is my first full project, so I've tried to be honest about what I got right, what I got wrong along the way, and what the data can't tell us.
 
